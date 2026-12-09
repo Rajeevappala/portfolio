@@ -1,0 +1,75 @@
+export const PROFILE = {
+  name: 'Appala Sai Rajeev',
+  firstName: 'Rajeev',
+  wordmark: 'rajeev',
+  title: 'Software Engineer',
+  role: 'Associate Software Engineer',
+  organization: 'GaintPro Software Technologies',
+  employmentPeriod: 'May 2026 – Present',
+  careerDirection: 'Azure Data Engineering',
+  location: 'Hyderabad, Telangana, India',
+  tagline: 'Building. Learning. Evolving.',
+  supportingStatement:
+    'Building modern web applications while exploring cloud technologies and Azure Data Engineering.',
+  introLabel: "HI, I'M RAJEEV • ASSOCIATE SOFTWARE ENGINEER",
+  summary:
+    'Associate Software Engineer with professional experience in software application development and foundational knowledge of Data Engineering concepts. Practical exposure to Python, SQL, ETL workflows, relational database design, and Microsoft Azure data services through technical learning and hands-on projects. Demonstrated ability in API integration, PostgreSQL schema modeling, and data transformation.',
+  aboutHeading: {
+    line1: 'Beyond the code.',
+    line2: 'Always evolving.',
+  },
+  aboutGreeting: "Hello, I'm Rajeev Appala.",
+  whyHeading: {
+    line1: 'Building solutions.',
+    line2: 'Growing beyond boundaries.',
+  },
+  whyDescription:
+    'A software engineering professional focused on building practical digital solutions while continuously expanding my technical expertise.',
+  aboutBio: [
+    "I'm an Associate Software Engineer at GaintPro Software Technologies, focused on building practical digital solutions and solving real-world problems.",
+    "Currently, I'm expanding my expertise in SQL, Python and Microsoft Azure, with a growing focus on Data Engineering.",
+  ],
+  aboutLocation: 'Hyderabad, India',
+  portrait: {
+    webp: '/assets/images/profile/hero-portrait.webp',
+    png: '/assets/images/profile/hero-portrait.png',
+    alt: 'Portrait of Appala Sai Rajeev wearing a black zip-up jacket and glasses',
+    width: 1024,
+    height: 792,
+  },
+  aboutPortrait: {
+    webp: '/assets/images/profile/about-portrait.webp',
+    png: '/assets/images/profile/about-portrait.png',
+    alt: 'Monochrome editorial portrait of Appala Sai Rajeev seated in a black crewneck sweatshirt',
+    width: 953,
+    height: 967,
+  },
+  aboutRegister: [
+    { label: 'CURRENT ROLE', value: 'Associate Software Engineer' },
+    { label: 'ORGANIZATION', value: 'GaintPro Software Technologies' },
+    { label: 'BASED IN', value: 'Hyderabad, India' },
+    { label: 'TECHNICAL INTERESTS', value: 'Software & Data Engineering' },
+    { label: 'CURRENTLY EXPLORING', value: 'Microsoft Azure & ETL Pipelines' },
+    { label: 'CAREER DIRECTION', value: 'Azure Data Engineering' },
+  ],
+  links: {
+    email: 'rajeevappala055@gmail.com',
+    linkedin: 'https://linkedin.com/in/sairajeevappala',
+    github: 'https://github.com/Rajeevappala',
+    resumePdf: '/resume/Rajeev_Appala_Resume.pdf',
+  },
+  infoGrid: [
+    { label: 'Current Role', value: 'Associate Software Engineer' },
+    { label: 'Organization', value: 'GaintPro Software Technologies' },
+    { label: 'Education', value: 'B.E. Automobile Engineering (7.68 CGPA)' },
+    { label: 'Location', value: 'Hyderabad, Telangana, India' },
+    { label: 'Technical Focus', value: 'React, REST APIs, Python & SQL' },
+    { label: 'Career Direction', value: 'Azure Data Engineering' },
+  ],
+  whyMetrics: [
+    { value: 3, suffix: '', label: 'Core Engineering & Data Projects' },
+    { value: 5, suffix: '', label: 'Completed Technical Certifications' },
+    { value: 7.68, decimals: 2, suffix: '', label: 'B.E. Academic CGPA (/ 10)' },
+    { value: 2, suffix: '', label: 'Industry Roles (Genpact & GaintPro)' },
+  ],
+};

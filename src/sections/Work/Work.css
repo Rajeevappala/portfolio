@@ -1,0 +1,305 @@
+.work-section {
+  position: relative;
+  background: var(--bg-obsidian);
+  color: var(--text-primary);
+  padding: var(--section-pad-y) 0;
+  overflow: hidden;
+}
+
+.work-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.work-heading {
+  font-size: clamp(2.4rem, 4.8vw, 4.2rem);
+  color: var(--pure-white);
+}
+
+.work-counter {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+}
+
+.work-counter strong {
+  color: var(--blue-primary);
+  font-weight: 700;
+}
+
+.work-stage {
+  position: relative;
+  perspective: 1600px;
+  min-height: clamp(340px, 48vw, 480px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  touch-action: pan-y;
+}
+
+.work-reel {
+  position: relative;
+  width: 100%;
+  height: clamp(300px, 42vw, 450px);
+  transform-style: preserve-3d;
+}
+
+.work-card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(680px, 76vw);
+  height: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-dark-strong);
+  background: var(--bg-panel);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65);
+  transition:
+    transform 0.52s var(--ease-editorial),
+    opacity 0.45s ease,
+    filter 0.45s ease,
+    border-color 0.35s ease;
+  will-change: transform, opacity;
+  cursor: pointer;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.work-card--center {
+  transform: translate3d(-50%, 0, 0) rotateY(0deg) scale(1);
+  opacity: 1;
+  z-index: 10;
+  border-color: rgba(132, 175, 229, 0.52);
+}
+
+.work-card--left {
+  transform: translate3d(-94%, 14px, -150px) rotateY(18deg) scale(0.84);
+  opacity: 0.48;
+  filter: brightness(0.7);
+  z-index: 5;
+}
+
+.work-card--left:hover {
+  opacity: 0.72;
+  filter: brightness(0.88);
+  border-color: rgba(132, 175, 229, 0.35);
+}
+
+.work-card--right {
+  transform: translate3d(-6%, 14px, -150px) rotateY(-18deg) scale(0.84);
+  opacity: 0.48;
+  filter: brightness(0.7);
+  z-index: 5;
+}
+
+.work-card--right:hover {
+  opacity: 0.72;
+  filter: brightness(0.88);
+  border-color: rgba(132, 175, 229, 0.35);
+}
+
+.work-card--hidden {
+  transform: translate3d(-50%, 36px, -300px) scale(0.72);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.work-card-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+/* Left & Right Carousel Navigation Arrows */
+.work-side-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 15;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--border-dark-strong);
+  background: rgba(7, 8, 12, 0.78);
+  backdrop-filter: blur(10px);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s var(--ease-editorial);
+}
+
+.work-side-arrow--prev {
+  left: clamp(0.25rem, 1.5vw, 1.25rem);
+}
+
+.work-side-arrow--next {
+  right: clamp(0.25rem, 1.5vw, 1.25rem);
+}
+
+.work-side-arrow:hover {
+  border-color: var(--blue-primary);
+  background: rgba(132, 175, 229, 0.18);
+  color: var(--pure-white);
+  transform: translateY(-50%) scale(1.06);
+}
+
+/* Lightweight CSS reflective floor */
+.work-reflection {
+  width: min(680px, 76vw);
+  height: 70px;
+  margin: 0.55rem auto 0;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  opacity: 0.22;
+  transform: scaleY(-1);
+  mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent 90%);
+  -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent 90%);
+  pointer-events: none;
+}
+
+.work-reflection img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: bottom center;
+  filter: blur(2px);
+}
+
+/* Pagination Indicators */
+.work-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+
+.work-pagination-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 244, 242, 0.28);
+  background: rgba(244, 244, 242, 0.16);
+  transition: width 0.35s var(--ease-editorial), background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.work-pagination-dot:hover {
+  border-color: var(--blue-primary);
+  background: rgba(132, 175, 229, 0.5);
+}
+
+.work-pagination-dot--active {
+  width: 30px;
+  background: var(--blue-primary);
+  border-color: var(--blue-light);
+}
+
+.work-meta-bar {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dark);
+}
+
+.work-meta-copy {
+  max-width: 620px;
+}
+
+.work-meta-cat {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blue-primary);
+  margin-bottom: 0.45rem;
+}
+
+.work-meta-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+  font-weight: 400;
+  margin: 0 0 0.55rem;
+  color: var(--pure-white);
+}
+
+.work-meta-desc {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+.work-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .work-card {
+    width: min(560px, 78vw);
+  }
+
+  .work-card--left {
+    transform: translate3d(-80%, 12px, -130px) rotateY(14deg) scale(0.84);
+    opacity: 0.38;
+  }
+
+  .work-card--right {
+    transform: translate3d(-20%, 12px, -130px) rotateY(-14deg) scale(0.84);
+    opacity: 0.38;
+  }
+}
+
+@media (max-width: 640px) {
+  .work-stage {
+    min-height: 260px;
+  }
+
+  .work-reel {
+    height: 240px;
+  }
+
+  .work-card {
+    width: 78vw;
+  }
+
+  .work-card--left {
+    transform: translate3d(-72%, 10px, -110px) rotateY(12deg) scale(0.84);
+    opacity: 0.32;
+  }
+
+  .work-card--right {
+    transform: translate3d(-28%, 10px, -110px) rotateY(-12deg) scale(0.84);
+    opacity: 0.32;
+  }
+
+  .work-side-arrow {
+    width: 38px;
+    height: 38px;
+  }
+
+  .work-reflection {
+    width: 78vw;
+    height: 46px;
+  }
+}

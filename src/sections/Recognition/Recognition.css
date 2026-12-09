@@ -1,0 +1,138 @@
+.recognition-section {
+  position: relative;
+  background: var(--bg-obsidian);
+  color: var(--text-primary);
+  padding: var(--section-pad-y) 0;
+}
+
+.recognition-heading {
+  font-size: clamp(2.35rem, 4.6vw, 4rem);
+  color: var(--pure-white);
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.recognition-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 420px) 1fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.recognition-achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.achievement-card {
+  padding: 1.65rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-panel);
+  border: 1px solid var(--border-dark);
+}
+
+.achievement-number {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 4.8vw, 4.2rem);
+  line-height: 1;
+  color: var(--blue-primary);
+}
+
+.achievement-title {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  margin: 0.65rem 0 0.35rem;
+  color: var(--pure-white);
+}
+
+.achievement-detail {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.cert-register {
+  border-top: 1px solid var(--border-dark-strong);
+}
+
+.cert-row {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.5rem 0.25rem;
+  border-bottom: 1px solid var(--border-dark);
+  transition: border-color 0.25s ease;
+}
+
+.cert-row:hover {
+  border-bottom-color: var(--blue-primary);
+}
+
+.cert-index {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--blue-primary);
+}
+
+.cert-name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+  font-weight: 400;
+  margin: 0 0 0.25rem;
+  color: var(--pure-white);
+}
+
+.cert-focus {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.cert-meta {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.cert-status {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-blue);
+  color: var(--blue-light);
+}
+
+.cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--blue-bright);
+}
+
+.cert-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 920px) {
+  .recognition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cert-row {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .cert-meta {
+    text-align: left;
+    align-items: flex-start;
+  }
+}

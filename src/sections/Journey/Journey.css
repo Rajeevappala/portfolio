@@ -1,0 +1,181 @@
+.journey-section {
+  position: relative;
+  background: linear-gradient(180deg, var(--ice-blue) 0%, var(--ice-blue-soft) 100%);
+  color: var(--ink-dark);
+  padding: var(--section-pad-y) 0;
+}
+
+.journey-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.journey-heading {
+  font-size: clamp(2.35rem, 4.6vw, 4rem);
+  color: var(--ink-dark);
+}
+
+.journey-heading em {
+  font-style: italic;
+  color: var(--blue-deep);
+}
+
+.journey-layout {
+  display: grid;
+  grid-template-columns: minmax(290px, 440px) 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.journey-dial-sticky {
+  position: sticky;
+  top: calc(var(--nav-height) + 2rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(47, 102, 184, 0.22);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: 0 28px 65px rgba(7, 8, 12, 0.08);
+}
+
+.journey-dial-svg {
+  width: min(360px, 100%);
+  height: auto;
+}
+
+.journey-dial-center-year {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  fill: var(--ink-dark);
+}
+
+.journey-dial-center-kind {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  fill: var(--blue-deep);
+}
+
+.journey-dial-caption {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.journey-dial-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  margin: 0;
+  color: var(--ink-dark);
+}
+
+.journey-dial-org {
+  margin: 0.3rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.journey-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.journey-item {
+  width: 100%;
+  text-align: left;
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(7, 8, 12, 0.12);
+  background: rgba(255, 255, 255, 0.65);
+  transition: transform 0.28s var(--ease-editorial), border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.28s ease;
+}
+
+.journey-item:hover,
+.journey-item--active {
+  background: var(--pure-white);
+  border-color: var(--blue-deep);
+  transform: translateX(4px);
+  box-shadow: 0 18px 40px rgba(47, 102, 184, 0.12);
+}
+
+.journey-item-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.journey-item-year {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  color: var(--blue-deep);
+  font-weight: 700;
+}
+
+.journey-badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+}
+
+.journey-badge--completed {
+  background: rgba(7, 8, 12, 0.08);
+  color: var(--ink-dark);
+}
+
+.journey-badge--current {
+  background: var(--ink-dark);
+  color: var(--pure-white);
+}
+
+.journey-badge--future {
+  background: rgba(47, 102, 184, 0.15);
+  color: var(--blue-deep);
+  border: 1px dashed var(--blue-deep);
+}
+
+.journey-item-title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin: 0 0 0.25rem;
+  color: var(--ink-dark);
+}
+
+.journey-item-org {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.65rem;
+}
+
+.journey-item-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 960px) {
+  .journey-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-dial-sticky {
+    position: static;
+  }
+}

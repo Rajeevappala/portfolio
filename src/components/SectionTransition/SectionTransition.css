@@ -1,0 +1,15 @@
+.section-arc-bridge {
+  position: relative;
+  width: 100%;
+  height: clamp(44px, 6vw, 92px);
+  overflow: hidden;
+  pointer-events: none;
+  margin-top: -1px;
+  z-index: 4;
+}
+
+.section-arc-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

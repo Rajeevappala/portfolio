@@ -1,0 +1,47 @@
+:root {
+  /* Black palette */
+  --bg-obsidian: #07080c;
+  --bg-secondary: #0a0b0f;
+  --bg-panel: #11141b;
+
+  /* White palette */
+  --text-primary: #f4f4f2;
+  --pure-white: #ffffff;
+  --text-muted: #9a9ca3;
+  --ink-dark: #07080c;
+  --ink-secondary: #11141b;
+  --ink-muted: #4b5263;
+
+  /* Blue palette */
+  --blue-primary: #84afe5;
+  --blue-bright: #8fbaf0;
+  --blue-light: #a3c4f1;
+  --blue-medium: #4f88d8;
+  --blue-deep: #2f66b8;
+  --ice-blue: #dce9fa;
+  --ice-blue-soft: #eef4fd;
+
+  /* Borders & subtle surfaces */
+  --border-dark: rgba(244, 244, 242, 0.1);
+  --border-dark-strong: rgba(244, 244, 242, 0.2);
+  --border-light: rgba(7, 8, 12, 0.12);
+  --border-blue: rgba(132, 175, 229, 0.32);
+
+  /* Typography */
+  --font-serif: 'Newsreader Variable', Georgia, serif;
+  --font-sans: 'Inter Tight Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-signature: 'Mrs Saint Delafield', cursive;
+
+  /* Layout */
+  --container-max: 1320px;
+  --nav-height: 76px;
+  --section-pad-y: clamp(5rem, 9vw, 9rem);
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+
+  /* Radii & Motion */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

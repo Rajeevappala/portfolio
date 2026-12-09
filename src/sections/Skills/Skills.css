@@ -1,0 +1,367 @@
+.skills-section {
+  position: relative;
+  background-color: #0C0E12;
+  color: #FFFFFF;
+  padding: clamp(4.5rem, 8vw, 7rem) 0;
+  overflow-x: clip;
+}
+
+.skills-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.skills-heading {
+  font-size: clamp(2.35rem, 4.6vw, 4rem);
+  color: #FFFFFF;
+}
+
+.skills-subtitle {
+  margin: 0.75rem 0 0;
+  color: #9CA3AF;
+  font-size: clamp(0.98rem, 1.1vw, 1.08rem);
+}
+
+.skills-tier-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #15171C;
+}
+
+.skills-legend-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: #9CA3AF;
+}
+
+.skills-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.skills-dot--pro {
+  background: #FFFFFF;
+}
+
+.skills-dot--proj {
+  background: var(--blue-primary);
+}
+
+.skills-dot--learn {
+  background: rgba(163, 196, 241, 0.45);
+  border: 1px solid var(--blue-light);
+}
+
+/* Category Filter Tabs */
+.skills-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1.75rem;
+}
+
+.skills-filter-btn {
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #15171C;
+  color: #9CA3AF;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+}
+
+.skills-filter-btn:hover {
+  border-color: var(--blue-primary);
+  color: #FFFFFF;
+}
+
+.skills-filter-btn--active {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+  color: #0C0E12;
+  font-weight: 700;
+}
+
+/* Asymmetric Bento Grid */
+.skills-bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.skills-bento--single {
+  grid-template-columns: 1fr;
+}
+
+.bento-card {
+  background-color: #15171C;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: clamp(1.25rem, 2.4vw, 1.75rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  min-width: 0;
+  transition: border-color 180ms ease;
+}
+
+.bento-card:hover {
+  border-color: rgba(132, 175, 229, 0.35);
+}
+
+.bento-card--featured {
+  border-color: rgba(132, 175, 229, 0.24);
+  background:
+    radial-gradient(circle at 92% 8%, rgba(132, 175, 229, 0.08), transparent 46%),
+    #15171C;
+}
+
+.bento-card--data-engineering {
+  grid-column: span 7;
+}
+
+.bento-card--databases {
+  grid-column: span 5;
+}
+
+.bento-card--software-development {
+  grid-column: span 6;
+}
+
+.bento-card--cloud-tools {
+  grid-column: span 6;
+}
+
+.bento-card--full {
+  grid-column: 1 / -1;
+}
+
+.bento-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.bento-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.bento-card-badge {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blue-primary);
+}
+
+.bento-card-count {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #9CA3AF;
+}
+
+.bento-card-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.bento-card-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #9CA3AF;
+}
+
+/* Illustrative Data Pipeline Diagram */
+.pipeline-box {
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: #0C0E12;
+  border: 1px solid rgba(132, 175, 229, 0.2);
+}
+
+.pipeline-header {
+  margin-bottom: 0.65rem;
+}
+
+.pipeline-caption {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+}
+
+.pipeline-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pipeline-step-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pipeline-node {
+  display: flex;
+  flex-direction: column;
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #15171C;
+}
+
+.pipeline-node-role {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9CA3AF;
+}
+
+.pipeline-node-name {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+.pipeline-arrow {
+  color: var(--blue-primary);
+  flex-shrink: 0;
+}
+
+/* Compact Technology Tiles */
+.bento-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.6rem;
+}
+
+.tech-tile {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.62rem 0.8rem;
+  border-radius: 10px;
+  background: #0C0E12;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  min-width: 0;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.tech-tile:hover {
+  border-color: rgba(132, 175, 229, 0.42);
+  background: rgba(132, 175, 229, 0.06);
+}
+
+.tech-tile-icon {
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--blue-primary);
+  flex-shrink: 0;
+}
+
+.tech-svg {
+  width: 17px;
+  height: 17px;
+}
+
+.tech-tile-name {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: #FFFFFF;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tech-tile-tier {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.16rem 0.45rem;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.tech-tile-tier--professional {
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+}
+
+.tech-tile-tier--project {
+  background: rgba(132, 175, 229, 0.16);
+  color: var(--blue-light);
+}
+
+.tech-tile-tier--learning {
+  background: rgba(156, 163, 175, 0.12);
+  color: #9CA3AF;
+}
+
+/* Tablet & Mobile Responsiveness */
+@media (max-width: 1040px) {
+  .skills-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bento-card--data-engineering {
+    grid-column: span 2;
+  }
+
+  .bento-card--databases,
+  .bento-card--software-development,
+  .bento-card--cloud-tools {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 720px) {
+  .skills-bento {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-card--data-engineering,
+  .bento-card--databases,
+  .bento-card--software-development,
+  .bento-card--cloud-tools {
+    grid-column: span 1;
+  }
+
+  .bento-tiles {
+    grid-template-columns: 1fr;
+  }
+}
