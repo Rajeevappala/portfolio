@@ -44,9 +44,10 @@
 
 .contact-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.5rem 1rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border-dark);
 }
@@ -92,6 +93,10 @@
 
 @media (max-width: 900px) {
   .contact-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-grid > * {
+    min-width: 0;
   }
 }

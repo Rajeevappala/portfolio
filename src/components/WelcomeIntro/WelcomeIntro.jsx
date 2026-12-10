@@ -33,25 +33,6 @@ const STAGE = {
   COMPLETED: 'COMPLETED',
 };
 
-const STORAGE_KEY = 'rajeev_portfolio_welcome_seen';
-
-// Play once per browser session; re-plays automatically in a new browser session
-export function hasSeenWelcomeIntro() {
-  try {
-    return window.sessionStorage.getItem(STORAGE_KEY) === '1';
-  } catch {
-    return false;
-  }
-}
-
-function markWelcomeSeen() {
-  try {
-    window.sessionStorage.setItem(STORAGE_KEY, '1');
-  } catch {
-    // Ignore storage access errors in restricted environments
-  }
-}
-
 export default function WelcomeIntro({ onRevealHero, onComplete }) {
   const [stage, setStage] = useState(STAGE.WRITING);
   const [reducedMotion, setReducedMotion] = useState(false);
@@ -94,7 +75,6 @@ export default function WelcomeIntro({ onRevealHero, onComplete }) {
     stageRef.current = STAGE.COMPLETED;
     setStage(STAGE.COMPLETED);
     clearAllTimers();
-    markWelcomeSeen();
     restoreScroll();
     onRevealHeroRef.current?.();
     onCompleteRef.current?.();
@@ -105,7 +85,6 @@ export default function WelcomeIntro({ onRevealHero, onComplete }) {
       if (stageRef.current === STAGE.FADING || stageRef.current === STAGE.COMPLETED) return;
       stageRef.current = STAGE.FADING;
       setStage(STAGE.FADING);
-      markWelcomeSeen();
       if (holdTimerRef.current) {
         clearTimeout(holdTimerRef.current);
         holdTimerRef.current = null;

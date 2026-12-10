@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { initSmoothScroll } from './animations/scrollController';
-import WelcomeIntro, { hasSeenWelcomeIntro } from './components/WelcomeIntro/WelcomeIntro';
+import WelcomeIntro from './components/WelcomeIntro/WelcomeIntro';
 import ScrollProgress from './components/ScrollProgress/ScrollProgress';
 import Navbar from './components/Navbar/Navbar';
 import SectionTransition from './components/SectionTransition/SectionTransition';
@@ -23,8 +23,8 @@ export default function App() {
   const [activeSection, setActiveSection] = useState('hero');
   const [lightboxProject, setLightboxProject] = useState(null);
   const [resumeOpen, setResumeOpen] = useState(false);
-  const [showIntro, setShowIntro] = useState(() => !hasSeenWelcomeIntro());
-  const [heroReady, setHeroReady] = useState(() => hasSeenWelcomeIntro());
+  const [showIntro, setShowIntro] = useState(true);
+  const [heroReady, setHeroReady] = useState(false);
 
   useEffect(() => {
     const cleanup = initSmoothScroll((progress) => {
